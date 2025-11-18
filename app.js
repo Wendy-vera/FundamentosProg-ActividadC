@@ -13,11 +13,11 @@ console.log(suma);
 */
 
 /*1.	Saludo personalizado 
-
+*/
 let nombre = prompt("ingresa tu nombre: ");
 let edad = prompt("ingresa tu edad: ");
 console.log("Hola"+ nombre + "tienes"+ edad + "años");
-*/
+
 
 /*2.	Área de un rectángulo
 
@@ -38,10 +38,12 @@ console.log("El promedio de las tres notas es "+ media)
 */
 
 /*4.	Conversión de monedas.
-*/
+
 let peso = parseInt(prompt("Ingrese la cantidad de pesos que quiera convertir a dolar"))
 let dolar = peso / 4000
-console.log(peso + " equivale a "+ dolar +"dolares")
+console.log(peso + " equivale a " + dolar + "dolares")
+*/
+
 /*5.	Conversión de temperatura.
 
 let C = parseFloat(prompt("Ingrese la temperatura en Celsius"));
@@ -49,4 +51,17 @@ let F = (C * 9 / 5) + 32;
 console.log("la temperatura "+C+" grados Celsius, equivale a "+F+" grados");
 */
 
-//6.	Calcular perímetro de un cuadrado.
+/*6.	Calcular perímetro de un cuadrado.
+
+let lado = parseInt(prompt("Ingrese el lado del cuadrado"));
+let perimetro = lado * 4;
+console.log("El perimetro del cuadrado es " + perimetro);
+*/
+
+/*7.	Calcular el doble y el triple.
+
+let num = parseInt(prompt("Ingrese un numero para calcular su doble y el triple"));
+let doble = num * 2;
+let triple = num * 3;
+console.log("El doble de "+3+" es "+doble+"  y el triple es "+ triple)
+*/
